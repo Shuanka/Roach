@@ -1,0 +1,17 @@
+# Arduino / ESP32
+*.hex
+*.elf
+*.bin
+*.map
+build/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets (local overrides)
+config.h
+secrets.h
